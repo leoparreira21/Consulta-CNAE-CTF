@@ -1,0 +1,41 @@
+[
+  {
+    "origem": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ftes/lista-de-todas-as-ftes/ftes-categoria-18-transporte-terminais-depositos-e-comercio-18-83",
+    "sei": "https://sei.ibama.gov.br/documento_consulta_externa.php?id_acesso_externo=1260849&id_documento=18751627&infra_hash=9291ea7c9254608a55bf091782495d07",
+    "versao": "1.5",
+    "disponibilizacao": "07/11/2024",
+    "codigo": "18-83",
+    "atividade": "Transporte de cargas perigosas – Lei Complementar nº 140/2011: art. 7º, XIV, “g”",
+    "pendencia": "Versões divergentes: ['Versão FTE:', '1.4', 'Data:', '29/01/2024']"
+  },
+  {
+    "origem": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ftes/lista-de-todas-as-ftes/ftes-categoria-20-uso-de-recursos-naturais-20-60-silvicultura-lei-no-12-651-2012-art-35-ssss-1o-3o-especies-nativas",
+    "pendencia": "Documento principal ausente ou ambíguo"
+  },
+  {
+    "origem": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ftes/lista-de-todas-as-ftes/ftes-categoria-20-uso-de-recursos-naturais-20-61-silvicultura-lei-no-12-651-2012-art-35-ss-1o-especies-exoticas",
+    "pendencia": "Documento principal ausente ou ambíguo"
+  },
+  {
+    "origem": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ftes/lista-de-todas-as-ftes/ftes-categoria-21-atividades-sujeitas-a-controle-e-fiscalizacao-ambiental-nao-relacionadas-no-anexo-viii-da-lei-no-6-938-1981-21-32-operacao-de-aerodromo-lei-no-6-938-1981-art-10",
+    "sei": "https://sei.ibama.gov.br/documento_consulta_externa.php?id_acesso_externo=705558&id_documento=12805129&infra_hash=d484cb3b89d485a63d51d50212fdfd7f",
+    "versao": "2.2",
+    "disponibilizacao": "08/11/2024",
+    "codigo": "21-32",
+    "atividade": "Operação de aeródromo – Lei nº 6.938/1981: art. 10",
+    "pendencia": "Versões divergentes: ['Versão FTE:', '2.1', 'Data:', '15/07/2022']"
+  },
+  {
+    "origem": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ftes/lista-de-todas-as-ftes/ftes-categoria-21-atividades-sujeitas-a-controle-e-fiscalizacao-ambiental-nao-relacionadas-no-anexo-viii-da-lei-no-6-938-1981-21-64-exportacao-de-carvao-vegetal-de-especies-exoticas-instrucao-normativa-ibama-no-15-2011-art-2o-ss-1o",
+    "pendencia": "Documento principal ausente ou ambíguo"
+  },
+  {
+    "origem": "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ftes/lista-de-todas-as-ftes/ftes-categoria-21-atividades-sujeitas-a-controle-e-fiscalizacao-ambiental-nao-relacionadas-no-anexo-viii-da-lei-no-6-938-1981-21-79-instalacoes-nucleares-e-radiativas-diversas-lei-complementar-no-140-2011-art-7o-xiv-201cg201d",
+    "sei": "https://sei.ibama.gov.br/documento_consulta_externa.php?id_acesso_externo=997411&id_documento=16562729&infra_hash=330518a164faf9ce03fbbe6d07dc16fb",
+    "versao": "1.3",
+    "disponibilizacao": "27/06/2023",
+    "codigo": "21-79",
+    "atividade": "Instalações nucleares e radiativas diversas – Lei Complementar nº 140/2011: art. 7º, XIV, “g”",
+    "pendencia": "Versões divergentes: ['Versão FTE:', '1.2', 'Data:', '05/05/2023']"
+  }
+]

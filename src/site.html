@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Consulte atividades, notas explicativas e hierarquia da CNAE-Subclasses 2.3 a partir das fontes do IBGE.">
+  <title>Consulta CNAE</title>
+  <link rel="stylesheet" href="/site.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a href="/" class="brand"><span class="logo" aria-hidden="true">▦</span> Consulta CNAE</a>
+      <nav aria-label="Navegação principal"><a href="/">Consultar CNAE</a><a href="/ftes">Consulta CTF</a><a href="#api">API e fontes</a></nav>
+    </div>
+  </header>
+  <main id="consulta">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div class="eyebrow"><span aria-hidden="true"></span>CNAE-SUBCLASSES 2.3</div>
+        <h1 id="title">Quais atividades este<br class="desktop"> CNAE abrange?</h1>
+        <p>Consulte os descritores, as atividades incluídas e as exclusões de cada subclasse com os dados da CONCLA/IBGE.</p>
+        <nav class="modos" aria-label="Modo de consulta"><a href="/" aria-current="page">Consulta individual</a><a href="/multiplos">Múltiplos CNAEs</a></nav>
+        <form id="search">
+          <label for="query" class="sr-only">Código CNAE ou atividade</label>
+          <div class="input-row">
+            <div class="input-shell"><span class="lens" aria-hidden="true"></span><input id="query" name="q" maxlength="100" placeholder="Digite um CNAE ou uma atividade" autocomplete="off"></div>
+            <button type="submit">Buscar</button>
+          </div>
+          <div class="examples"><span>Exemplos</span><button type="button" data-code="8122200">8122-2/00</button><button type="button" data-code="3702900">3702-9/00</button><button type="button" data-code="fossas sépticas">Fossas sépticas</button></div>
+        </form>
+      </div>
+    </section>
+    <div class="wrap workspace">
+      <div class="results-heading">
+        <div><h2 id="results-title">Resultado da consulta</h2><p id="status" role="status"></p></div>
+        <label class="filter" for="section"><span>Seção</span><select id="section"><option value="">Todas as seções</option></select></label>
+      </div>
+      <div id="results" aria-labelledby="results-title"></div>
+      <nav id="pages" class="pages" aria-label="Paginação" hidden><button type="button" id="prev">Anterior</button><span id="page-label"></span><button type="button" id="next">Próxima</button></nav>
+      <section id="api" class="api" aria-labelledby="api-title">
+        <div class="api-intro"><h2 id="api-title">API e fontes</h2><p>Use a API JSON para consultar a mesma base exibida no site.</p></div>
+        <div class="endpoints">
+          <a href="/api/v1/cnae/3702900"><span>Detalhe da subclasse</span><code>GET /api/v1/cnae/3702900</code></a>
+          <a href="/api/v1/cnae?q=fossas&amp;secao=E&amp;limite=20&amp;pagina=1"><span>Busca, filtros e paginação</span><code>GET /api/v1/cnae?q=fossas&amp;secao=E&amp;limite=20&amp;pagina=1</code></a>
+          <a href="/api/v1/meta"><span>Versão, seções e procedência</span><code>GET /api/v1/meta</code></a>
+        </div>
+        <details class="method">
+          <summary>Como os dados são organizados</summary>
+          <p>A planilha de estrutura da CONCLA define os códigos, os títulos e a hierarquia. A API do IBGE fornece os descritores e as notas. O vínculo é feito pelo código de sete dígitos, armazenado como texto para preservar zeros à esquerda.</p>
+          <p>No BigQuery, <code>basedosdados.br_bd_diretorios_brasil.cnae_2</code> é a tabela de referência para os códigos, a hierarquia e as versões. Use <code>indicador_cnae_2_3 = 1</code> como filtro de referência. O código <code>9900-8/00</code> vem da publicação oficial da CNAE 2.3 e da API do IBGE, pois ficou ausente da planilha e consta com indicador 0 no BigQuery. A tabela de correspondências serve para comparar versões.</p>
+          <p>Em cada pedido, o site lê uma cópia dos dados oficiais preparada para a publicação. O campo <code>publicada_em</code> informa a data dessa cópia.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap foot"><span>Consulta CNAE · Dados da CONCLA/IBGE</span><div><a href="https://concla.ibge.gov.br/busca-online-cnae.html">Busca oficial</a><a href="https://concla.ibge.gov.br/classificacoes/download-concla.html">Planilhas da CONCLA</a></div></div></footer>
+</body>
+</html>
