@@ -1,0 +1,14 @@
+{
+  "name": "consulta-cnae",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check dist/server/index.js",
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/start.mjs"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
