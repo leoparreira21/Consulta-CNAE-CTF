@@ -6,7 +6,8 @@
     "build": "node scripts/build.mjs",
     "check": "node --check dist/server/index.js",
     "dev": "node scripts/dev.mjs",
-    "start": "node scripts/start.mjs"
+    "start": "node scripts/start.mjs",
+    "test:fte": "python -m unittest discover -s tests -p 'test_*.py' && npm run build && node --test tests/ftes.test.mjs"
   },
   "engines": {
     "node": "24.x"
