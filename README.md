@@ -32,6 +32,8 @@ A consulta independente fica em `/ftes`. A API expõe `GET /api/v1/ftes` (q, cat
 
 Para atualizar, instale beautifulsoup4 e requests e execute `python scripts/import_ftes.py`. Confira `data/fte-pendencias.json` e os campos pendentes das fichas antes do build. O processo percorre a paginação e confere o código e a versão no documento principal. Uma execução que perca fichas do índice anterior é interrompida antes da substituição. A atualização entra em produção com a publicação do Worker.
 
+Execute `npm run test:fte` para verificar a leitura de PF/PJ (inclusive os marcadores de nota no rótulo), os campos pendentes e a prioridade do código exato. A ficha 18-1 v1.5 foi corrigida conforme o [índice oficial do Ibama](https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ftes/lista-de-todas-as-ftes/ftes-categoria-18-transporte-terminais-depositos-e-comercio-18-1-transporte-de-cargas-perigosas) e a nota (1) do SEI.
+
 A conferência da hierarquia usou a consulta abaixo. Os 1.331 caminhos (subclasse, classe, grupo, divisão e seção) coincidiram com o snapshot após remover a pontuação de apresentação.
 
 ```sql

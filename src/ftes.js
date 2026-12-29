@@ -55,7 +55,7 @@ function rotaFte(url) {
     const {codigo,atividade,categoria,versao,data,sei,origem,pf,pj} = f;
     return json({codigo,atividade,categoria,versao,data,sei,origem,pf,pj});
   }
-  const q=fold((p.get('q')||'').trim()),cat=p.get('categoria'),person=p.get('pessoa');
+  const q=fold((p.get('q')||'').trim()).replace(/^(\d+)\s*[-–—]\s*(\d+)$/, '$1-$2'),cat=p.get('categoria'),person=p.get('pessoa');
   const page=Number(p.get('pagina')??1),limit=Number(p.get('limite')??20);
   if(!Number.isInteger(page)||page<1||!Number.isInteger(limit)||limit<1||limit>100||q.length>200) return invalid('Confira a consulta e a paginação.');
   const words=q.split(/\s+/);
@@ -67,6 +67,7 @@ function rotaFte(url) {
     if(q) for(const [tipo,lines] of Object.entries(f.trechos)) for(const trecho of lines) if(matches(trecho)) trechos.push({tipo,trecho});
     if(!q || matches(f.codigo+' '+f.atividade)||trechos.length) rows.push({codigo:f.codigo,atividade:f.atividade,sei:f.sei,trechos});
   }
+  if(/^\d+-\d+$/.test(q)) rows.sort((a,b)=>Number(b.codigo===q)-Number(a.codigo===q));
   const itens=rows.slice((page-1)*limit,page*limit);
   if(api) return json({total:rows.length,pagina:page,limite:limit,itens});
   const cats=[...new Set(ftes.map(f=>f.categoria))].sort((a,b)=>Number(a)-Number(b));

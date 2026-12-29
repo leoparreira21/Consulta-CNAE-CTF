@@ -3,19 +3,52 @@ import json, re
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlparse
-from bs4 import BeautifulSoup
-import requests
 
 BASE = 'https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ftes/lista-de-todas-as-ftes'
 OUT = Path(__file__).resolve().parents[1] / 'data'
 
 def page(url):
+    from bs4 import BeautifulSoup
+    import requests
     response = requests.get(url, timeout=40)
     response.raise_for_status()
     return BeautifulSoup(response.content, 'html.parser', from_encoding=response.encoding if 'sei.ibama' in url else 'utf-8')
 
 def clean(node):
     return ' '.join(node.get_text(' ',strip=True).split())
+
+def extract_people(cells):
+    """Reconhece PF/PJ mesmo quando o rótulo contém notas numeradas do SEI.
+
+    Preserva os marcadores de nota junto à resposta; um campo ausente ou
+    não reconhecido continua pendente, nunca é inferido como Sim ou Não.
+    """
+    label_pattern = re.compile(
+        r'^Pessoa\s+(física|jurídica)\s*:?(?:\s*\(\s*\d+\s*\))*\s*:?$',
+        re.I,
+    )
+    value_pattern = re.compile(r'^(?:Sim|Não)(?:\(\d+\))*$', re.I)
+    results = {}
+    ambiguous = set()
+    for i, label in enumerate(cells[:-1]):
+        match = label_pattern.fullmatch(label.strip())
+        if not match:
+            continue
+        key = 'pf' if match.group(1).lower() == 'física' else 'pj'
+        value = cells[i + 1].strip()
+        if not value_pattern.fullmatch(re.sub(r'\s+', '', value)):
+            continue
+        # A nota pode estar no rótulo em vez da célula da resposta (FTE 18-1).
+        existing = set(re.findall(r'\(\s*(\d+)\s*\)', value))
+        for note in re.findall(r'\(\s*(\d+)\s*\)', label):
+            if note not in existing:
+                value += f' ({note})'
+                existing.add(note)
+        if key in results and results[key] != value:
+            ambiguous.add(key)
+        results[key] = value
+    return {k: v for k, v in results.items() if k not in ambiguous}
+
 
 def extract(url):
     item = {'origem':url}
@@ -41,8 +74,7 @@ def extract(url):
                 if v[1]!=item['versao']: raise ValueError('Versões divergentes: '+str(v))
                 item['data']=v[3]
             elif 'Tipo de pessoa:' in v:
-                for label,k in [('Pessoa física:','pf'),('Pessoa jurídica:','pj')]:
-                    if label in v and v.index(label)+1<len(v): item[k]=v[v.index(label)+1]
+                item.update(extract_people(v))
             elif h.startswith('a descrição não compreende'): section='Exclusão'
             elif h.startswith('a descrição compreende'): section='Inclusão'
             elif h.startswith(('definições e linhas','observações:')): section='Condição'
