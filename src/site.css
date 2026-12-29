@@ -245,3 +245,11 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .8
 #colar-imagem {border:1px dashed #a8cbad;border-radius:.55rem;padding:.8rem}
 #previa-recorte {display:block;max-width:100%;height:auto;max-height:19rem;object-fit:contain;margin-top:.6rem;background:white}
 .colar-aviso kbd {font:600 .9em monospace}
+
+/* Códigos revogados não são apresentados como enquadramentos atuais. */
+.fte form .fte-incluir-historico { grid-column:1/-1; display:flex; gap:.5rem; align-items:center; }
+.fte form .fte-incluir-historico input { width:1rem; height:1rem; margin:0; accent-color:#71384f; }
+.fte .fte-historico { color:#723b22; background:#fff2dc; padding:.7rem; border-left:3px solid #ba745c; }
+.fte .fte-historico a { display:inline; padding:0; text-decoration:underline; }
+
+.fte .fte-documento-versao { display:block; margin:.15rem 0 0; color:#68565d; font:normal .72rem/1.35 system-ui,sans-serif; letter-spacing:normal; text-transform:none; }

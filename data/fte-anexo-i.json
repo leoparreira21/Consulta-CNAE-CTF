@@ -1,0 +1,1227 @@
+{
+  "1-1": {
+    "codigo": "1-1",
+    "titulo": "Pesquisa mineral com guia de utilização",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 6
+  },
+  "1-2": {
+    "codigo": "1-2",
+    "titulo": "Lavra a céu aberto, inclusive de aluvião, com ou sem beneficiamento",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 6
+  },
+  "1-3": {
+    "codigo": "1-3",
+    "titulo": "Lavra subterrânea com ou sem beneficiamento",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "1-4": {
+    "codigo": "1-4",
+    "titulo": "Lavra garimpeira",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 6
+  },
+  "1-5": {
+    "codigo": "1-5",
+    "titulo": "Perfuração de poços e produção de petróleo e gás natural",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "2-1": {
+    "codigo": "2-1",
+    "titulo": "Beneficiamento de minerais não metálicos, não associados a extração",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "2-2": {
+    "codigo": "2-2",
+    "titulo": "Fabricação e elaboração de produtos minerais não metálicos tais como produção de material cerâmico, cimento, gesso, amianto, vidro e similares",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-1": {
+    "codigo": "3-1",
+    "titulo": "Fabricação de aço e de produtos siderúrgicos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-2": {
+    "codigo": "3-2",
+    "titulo": "Produção de fundidos de ferro e aço, forjados, arames, relaminados com ou sem tratamento de superfície, inclusive galvanoplastia",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-3": {
+    "codigo": "3-3",
+    "titulo": "Metalurgia dos metais não-ferrosos, em formas primárias e secundárias, inclusive ouro",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-4": {
+    "codigo": "3-4",
+    "titulo": "Produção de laminados, ligas, artefatos de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-5": {
+    "codigo": "3-5",
+    "titulo": "Relaminação de metais não-ferrosos, inclusive ligas",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-6": {
+    "codigo": "3-6",
+    "titulo": "Produção de soldas e anodos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-7": {
+    "codigo": "3-7",
+    "titulo": "Metalurgia de metais preciosos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-8": {
+    "codigo": "3-8",
+    "titulo": "Metalurgia do pó, inclusive peças moldadas",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-9": {
+    "codigo": "3-9",
+    "titulo": "Fabricação de estruturas metálicas com ou sem tratamento de superfície, inclusive galvanoplastia",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-10": {
+    "codigo": "3-10",
+    "titulo": "Fabricação de artefatos de ferro, aço e de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "3-11": {
+    "codigo": "3-11",
+    "titulo": "Têmpera e cementação de aço, recozimento de arames, tratamento de superfície",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "4-1": {
+    "codigo": "4-1",
+    "titulo": "Fabricação de máquinas, aparelhos, peças, utensílios e acessórios com e sem tratamento térmico ou de superfície",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "5-1": {
+    "codigo": "5-1",
+    "titulo": "Fabricação de pilhas, baterias e outros acumuladores",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "5-2": {
+    "codigo": "5-2",
+    "titulo": "Fabricação de material elétrico, eletrônico e equipamentos para telecomunicação e informática",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "5-3": {
+    "codigo": "5-3",
+    "titulo": "Fabricação de aparelhos elétricos e eletrodomésticos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "6-1": {
+    "codigo": "6-1",
+    "titulo": "Fabricação e montagem de veículos rodoviários e ferroviários, peças e acessórios",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "6-2": {
+    "codigo": "6-2",
+    "titulo": "Fabricação e montagem de aeronaves",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "6-3": {
+    "codigo": "6-3",
+    "titulo": "Fabricação e reparo de embarcações e estruturas flutuantes",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "7-1": {
+    "codigo": "7-1",
+    "titulo": "Serraria e desdobramento de madeira",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "7-2": {
+    "codigo": "7-2",
+    "titulo": "Preservação de madeira",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "7-3": {
+    "codigo": "7-3",
+    "titulo": "Fabricação de chapas, placas de madeira aglomerada, prensada e compensada",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "7-4": {
+    "codigo": "7-4",
+    "titulo": "Fabricação de estruturas de madeira e móveis",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 6
+  },
+  "8-1": {
+    "codigo": "8-1",
+    "titulo": "Fabricação de celulose e pasta mecânica",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "8-2": {
+    "codigo": "8-2",
+    "titulo": "Fabricação de papel e papelão",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "8-3": {
+    "codigo": "8-3",
+    "titulo": "Fabricação de artefatos de papel, papelão, cartolina, cartão e fibra prensada",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "9-1": {
+    "codigo": "9-1",
+    "titulo": "Beneficiamento de borracha natural",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "9-3": {
+    "codigo": "9-3",
+    "titulo": "Fabricação de laminados e fios de borracha",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "9-4": {
+    "codigo": "9-4",
+    "titulo": "Fabricação de espuma de borracha e de artefatos de espuma de borracha, inclusive látex",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "9-5": {
+    "codigo": "9-5",
+    "titulo": "Fabricação de câmara de ar",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "9-6": {
+    "codigo": "9-6",
+    "titulo": "Fabricação de pneumáticos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "9-7": {
+    "codigo": "9-7",
+    "titulo": "Recondicionamento de pneumáticos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "10-1": {
+    "codigo": "10-1",
+    "titulo": "Secagem e salga de couros e peles",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "10-2": {
+    "codigo": "10-2",
+    "titulo": "Curtimento e outras preparações de couros e peles",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "10-3": {
+    "codigo": "10-3",
+    "titulo": "Fabricação de artefatos diversos de couros e peles",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "10-4": {
+    "codigo": "10-4",
+    "titulo": "Fabricação de cola animal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "11-1": {
+    "codigo": "11-1",
+    "titulo": "Beneficiamento de fibras têxteis, vegetais, de origem animal e sintéticos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "11-2": {
+    "codigo": "11-2",
+    "titulo": "Fabricação e acabamento de fios e tecidos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "11-3": {
+    "codigo": "11-3",
+    "titulo": "Tingimento, estamparia e outros acabamentos em peças do vestuário e artigos diversos de tecidos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "11-4": {
+    "codigo": "11-4",
+    "titulo": "Fabricação de calçados e componentes para calçados",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "12-1": {
+    "codigo": "12-1",
+    "titulo": "Fabricação de laminados plásticos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "12-2": {
+    "codigo": "12-2",
+    "titulo": "Fabricação de artefatos de material plástico",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "13-1": {
+    "codigo": "13-1",
+    "titulo": "Fabricação de cigarros, charutos, cigarrilhas e outras atividades de beneficiamento do fumo",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "14-1": {
+    "codigo": "14-1",
+    "titulo": "Usinas de produção de concreto",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "14-2": {
+    "codigo": "14-2",
+    "titulo": "Usinas de produção de asfalto",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-1": {
+    "codigo": "15-1",
+    "titulo": "Produção de substâncias e fabricação de produtos químicos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-2": {
+    "codigo": "15-2",
+    "titulo": "Fabricação de produtos derivados do processamento de petróleo, de rochas betuminosas e da madeira",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-3": {
+    "codigo": "15-3",
+    "titulo": "Fabricação de combustíveis não derivados de petróleo",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-4": {
+    "codigo": "15-4",
+    "titulo": "Produção de óleos, gorduras, ceras, vegetais e animais, óleos essenciais, vegetais e produtos similares, da destilação da madeira",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-5": {
+    "codigo": "15-5",
+    "titulo": "Fabricação de resinas e de fibras e fios artificiais e sintéticos e de borracha e látex sintéticos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-6": {
+    "codigo": "15-6",
+    "titulo": "Fabricação de pólvora, explosivos, detonantes, munição para caça e desporto, fósforo de segurança e artigos pirotécnicos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-7": {
+    "codigo": "15-7",
+    "titulo": "Recuperação e refino de solventes, óleos minerais, vegetais e animais",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-8": {
+    "codigo": "15-8",
+    "titulo": "Fabricação de concentrados aromáticos naturais, artificiais e sintéticos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-9": {
+    "codigo": "15-9",
+    "titulo": "Fabricação de preparados para limpeza e polimento, desinfetantes, inseticidas, germicidas e fungicidas",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 7
+  },
+  "15-10": {
+    "codigo": "15-10",
+    "titulo": "Fabricação de tintas, esmaltes, lacas, vernizes, impermeabilizantes, solventes e secantes",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "15-11": {
+    "codigo": "15-11",
+    "titulo": "Fabricação de fertilizantes e agroquímicos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "15-12": {
+    "codigo": "15-12",
+    "titulo": "Fabricação de produtos farmacêuticos e veterinários",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "15-13": {
+    "codigo": "15-13",
+    "titulo": "Fabricação de sabões, detergentes e velas",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "15-14": {
+    "codigo": "15-14",
+    "titulo": "Fabricação de perfumarias e cosméticos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "15-15": {
+    "codigo": "15-15",
+    "titulo": "Produção de álcool etílico, metanol e similares",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-1": {
+    "codigo": "16-1",
+    "titulo": "Beneficiamento, moagem, torrefação e fabricação de produtos alimentares",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-2": {
+    "codigo": "16-2",
+    "titulo": "Matadouros, abatedouros, frigoríficos, charqueadas e derivados de origem animal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-3": {
+    "codigo": "16-3",
+    "titulo": "Fabricação de conservas",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-4": {
+    "codigo": "16-4",
+    "titulo": "Preparação de pescados e fabricação de conservas de pescados",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-5": {
+    "codigo": "16-5",
+    "titulo": "Beneficiamento e industrialização de leite e derivados",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-6": {
+    "codigo": "16-6",
+    "titulo": "Fabricação e refinação de açúcar",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-7": {
+    "codigo": "16-7",
+    "titulo": "Refino e preparação de óleo e gorduras vegetais",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-8": {
+    "codigo": "16-8",
+    "titulo": "Produção de manteiga, cacau, gorduras de origem animal para alimentação",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-9": {
+    "codigo": "16-9",
+    "titulo": "Fabricação de fermentos e leveduras",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-10": {
+    "codigo": "16-10",
+    "titulo": "Fabricação de rações balanceadas e de alimentos preparados para animais",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-11": {
+    "codigo": "16-11",
+    "titulo": "Fabricação de vinhos e vinagre",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-12": {
+    "codigo": "16-12",
+    "titulo": "Fabricação de cervejas, chopes e maltes",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-13": {
+    "codigo": "16-13",
+    "titulo": "Fabricação de bebidas não alcoólicas, bem como engarrafamento e gaseificação e águas minerais",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "16-14": {
+    "codigo": "16-14",
+    "titulo": "Fabricação de bebidas alcoólicas",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "17-1": {
+    "codigo": "17-1",
+    "titulo": "Produção de energia termoelétrica",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 8
+  },
+  "17-4": {
+    "codigo": "17-4",
+    "titulo": "Destinação de resíduos de esgotos sanitários e de resíduos sólidos urbanos, inclusive aqueles provenientes de fossas",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "17-5": {
+    "codigo": "17-5",
+    "titulo": "Dragagem e derrocamentos em corpos d'água",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "17-57": {
+    "codigo": "17-57",
+    "titulo": "Tratamento e destinação de resíduos industriais líquidos e sólidos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "17-61": {
+    "codigo": "17-61",
+    "titulo": "Disposição de resíduos especiais",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "17-67": {
+    "codigo": "17-67",
+    "titulo": "Recuperação de áreas degradadas",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 8
+  },
+  "17-68": {
+    "codigo": "17-68",
+    "titulo": "Recuperação de áreas contaminadas",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "17-69": {
+    "codigo": "17-69",
+    "titulo": "Tratamento e destinação de resíduos industriais líquidos e sólidos - Lei Complementar nº 140/2011: art. 7º, XIV, \"g\"",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "18-1": {
+    "codigo": "18-1",
+    "titulo": "Transporte de cargas perigosas",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 8
+  },
+  "18-2": {
+    "codigo": "18-2",
+    "titulo": "Transporte por dutos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "18-3": {
+    "codigo": "18-3",
+    "titulo": "Marinas, portos e aeroportos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 8
+  },
+  "18-4": {
+    "codigo": "18-4",
+    "titulo": "Terminais de minério, petróleo e derivados e produtos químicos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "18-5": {
+    "codigo": "18-5",
+    "titulo": "Depósito de produtos químicos e produtos perigosos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "18-6": {
+    "codigo": "18-6",
+    "titulo": "Comércio de combustíveis e derivados de petróleo",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "18-7": {
+    "codigo": "18-7",
+    "titulo": "Comércio de produtos químicos e produtos perigosos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "18-83": {
+    "codigo": "18-83",
+    "titulo": "Transporte de cargas perigosas - Lei Complementar nº 140/2011: art. 7º, XIV, \"g\"",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "18-84": {
+    "codigo": "18-84",
+    "titulo": "Depósito de produtos químicos e produtos perigosos - Lei Complementar nº 140/2011: art. 7º, XIV, \"g\"",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "19-1": {
+    "codigo": "19-1",
+    "titulo": "Complexos turísticos e de lazer, inclusive parques temáticos",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "20-2": {
+    "codigo": "20-2",
+    "titulo": "Exploração econômica da madeira ou lenha e subprodutos florestais",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "20-5": {
+    "codigo": "20-5",
+    "titulo": "Utilização do patrimônio genético natural",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "20-6": {
+    "codigo": "20-6",
+    "titulo": "Exploração de recursos aquáticos vivos",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "20-21": {
+    "codigo": "20-21",
+    "titulo": "Importação ou exportação de fauna nativa brasileira",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "20-22": {
+    "codigo": "20-22",
+    "titulo": "Importação ou exportação de flora nativa brasileira",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "20-23": {
+    "codigo": "20-23",
+    "titulo": "Atividade de criação e exploração econômica de fauna exótica e de fauna silvestre - Resolução CONAMA nº 489/2018: art. 4º, IV",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "20-25": {
+    "codigo": "20-25",
+    "titulo": "Atividade de criação e exploração econômica de fauna exótica e de fauna silvestre - Resolução CONAMA nº 489/2018: art. 4º, X",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "20-26": {
+    "codigo": "20-26",
+    "titulo": "Introdução de espécies exóticas, exceto para melhoramento genético vegetal e uso na agricultura",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "20-35": {
+    "codigo": "20-35",
+    "titulo": "Introdução de espécies geneticamente modificadas previamente identificadas pela CTNBio como potencialmente causadoras de significativa degradação do meio ambiente",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "20-37": {
+    "codigo": "20-37",
+    "titulo": "Uso da diversidade biológica pela biotecnologia em atividades previamente identificadas pela CTNBio como potencialmente causadoras de significativa degradação do meio ambiente",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "20-54": {
+    "codigo": "20-54",
+    "titulo": "Exploração de recursos aquáticos vivos - Lei nº 11.959/2009: art. 2º, II",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "20-63": {
+    "codigo": "20-63",
+    "titulo": "Exploração econômica da madeira ou lenha e subprodutos florestais - Instrução Normativa IBAMA nº 21/2014: 7º, II",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "20-81": {
+    "codigo": "20-81",
+    "titulo": "Atividade de criação e exploração econômica de fauna exótica e de fauna silvestre - Resolução CONAMA nº 496/2020",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "21-3": {
+    "codigo": "21-3",
+    "titulo": "Utilização técnica de substâncias controladas - Protocolo de Montreal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "21-5": {
+    "codigo": "21-5",
+    "titulo": "Pesquisa e experimentação de agrotóxicos e remediadores",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "21-28": {
+    "codigo": "21-28",
+    "titulo": "Conversão de sistema de Gás Natural - Resolução CONAMA nº 291/2001",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "21-30": {
+    "codigo": "21-30",
+    "titulo": "Operação de rodovia - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "21-31": {
+    "codigo": "21-31",
+    "titulo": "Operação de hidrovia - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "21-32": {
+    "codigo": "21-32",
+    "titulo": "Operação de aeródromo - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 9
+  },
+  "21-33": {
+    "codigo": "21-33",
+    "titulo": "Estações de tratamento de água - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 9
+  },
+  "21-34": {
+    "codigo": "21-34",
+    "titulo": "Transmissão de energia elétrica - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-35": {
+    "codigo": "21-35",
+    "titulo": "Geração de energia hidrelétrica - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-36": {
+    "codigo": "21-36",
+    "titulo": "Geração de energia eólica e de outras fontes alternativas - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-37": {
+    "codigo": "21-37",
+    "titulo": "Distribuição de energia elétrica - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-40": {
+    "codigo": "21-40",
+    "titulo": "Comércio exterior de resíduos controlados - Decreto nº 875/1993",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-41": {
+    "codigo": "21-41",
+    "titulo": "Importação de lâmpadas fluorescentes, de vapor de sódio e mercúrio e de luz mista - Lei nº 12.305/2010",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-42": {
+    "codigo": "21-42",
+    "titulo": "Importação de eletrodomésticos - Resolução CONAMA nº 20/1994",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-43": {
+    "codigo": "21-43",
+    "titulo": "Importação de veículos automotores para uso próprio - Lei nº 8.723/1993",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-44": {
+    "codigo": "21-44",
+    "titulo": "Importação de veículos automotores para fins de comercialização - Lei nº 8.723/1993",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-45": {
+    "codigo": "21-45",
+    "titulo": "Importação de pneus e similares - Resolução CONAMA nº 416/2009",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-46": {
+    "codigo": "21-46",
+    "titulo": "Controle de plantas aquáticas - Resolução CONAMA nº 467/2015",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-47": {
+    "codigo": "21-47",
+    "titulo": "Aplicação de agrotóxicos e afins - Lei nº 14.785/2023",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-48": {
+    "codigo": "21-48",
+    "titulo": "Consumo industrial de madeira, de lenha e de carvão vegetal - Lei nº 12.651/2012: art. 34",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-49": {
+    "codigo": "21-49",
+    "titulo": "Transporte de produtos florestais - Lei nº 12.651/2012: art. 36",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-50": {
+    "codigo": "21-50",
+    "titulo": "Armazenamento de produtos florestais - Lei nº 12.651/2012: art. 36",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-52": {
+    "codigo": "21-52",
+    "titulo": "Centro de triagem e reabilitação - Resolução CONAMA nº 489/2018: art. 4º, II",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-53": {
+    "codigo": "21-53",
+    "titulo": "Manutenção de fauna silvestre ou exótica - Resolução CONAMA nº 489/2018: art. 4º, IX",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-55": {
+    "codigo": "21-55",
+    "titulo": "Criação científica de fauna exótica e de fauna silvestre - Resolução CONAMA nº 489/2018: art. 4º, III",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-56": {
+    "codigo": "21-56",
+    "titulo": "Criação conservacionista de fauna silvestre - Resolução CONAMA nº 489/2018: art. 4º, V",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-57": {
+    "codigo": "21-57",
+    "titulo": "Importação ou exportação de fauna exótica - Portaria IBAMA nº 93/1998",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-58": {
+    "codigo": "21-58",
+    "titulo": "Manejo de fauna exótica invasora - Resolução CONABIO nº 7/2018",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-59": {
+    "codigo": "21-59",
+    "titulo": "Manejo de fauna sinantrópica nociva - Instrução Normativa IBAMA nº 141/2006",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-60": {
+    "codigo": "21-60",
+    "titulo": "Criação amadorista de passeriformes da fauna silvestre - Instrução Normativa IBAMA nº 10/2011",
+    "pj": "Não",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-67": {
+    "codigo": "21-67",
+    "titulo": "Comércio atacadista de madeira, de lenha e de outros produtos florestais - Lei nº 12.651/2012: art. 37",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-68": {
+    "codigo": "21-68",
+    "titulo": "Comércio varejista de madeira, de lenha e de outros produtos florestais - Lei nº 12.651/2012: art. 37",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-69": {
+    "codigo": "21-69",
+    "titulo": "Comercialização de recursos pesqueiros - Lei nº 11.959/2009: art. 3º, X; art. 31",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-70": {
+    "codigo": "21-70",
+    "titulo": "Revenda de organismos aquáticos vivos ornamentais - Lei nº 11.959/2009: art. 3º, X; art. 31",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-71": {
+    "codigo": "21-71",
+    "titulo": "Empreendimento comercial de animais vivos da fauna silvestre ou fauna exótica - Resolução CONAMA nº 489/2018: art. 4º, VII",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-72": {
+    "codigo": "21-72",
+    "titulo": "Empreendimento comercial de partes, produtos e subprodutos da fauna silvestre ou exótica - Resolução CONAMA nº 489/2018: art. 4º, VIII",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 10
+  },
+  "21-74": {
+    "codigo": "21-74",
+    "titulo": "Criação de animais - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 10
+  },
+  "21-75": {
+    "codigo": "21-75",
+    "titulo": "Irrigação - Resolução CONAMA nº 284/2001: art. 2º",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 11
+  },
+  "21-76": {
+    "codigo": "21-76",
+    "titulo": "Cemitério - Resolução CONAMA nº 335/2003: art. 1º",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-77": {
+    "codigo": "21-77",
+    "titulo": "Sistema crematório - Resolução CONAMA nº 316/2002: art. 17",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-78": {
+    "codigo": "21-78",
+    "titulo": "Operação de cabos de comunicação e transmissão de dados - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-79": {
+    "codigo": "21-79",
+    "titulo": "Instalações nucleares e radiativas diversas - Lei Complementar nº 140/2011: art. 7º, XIV, \"g\"",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-80": {
+    "codigo": "21-80",
+    "titulo": "Atividades de apoio à mineração",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-81": {
+    "codigo": "21-81",
+    "titulo": "Captura, coleta, manejo e transporte de fauna silvestre para fins de licenciamento ambiental - exclusiva para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 11
+  },
+  "21-82": {
+    "codigo": "21-82",
+    "titulo": "Empreendimento agropecuário - exclusivo para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 11
+  },
+  "21-83": {
+    "codigo": "21-83",
+    "titulo": "Emprego do fogo - exclusivo para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 11
+  },
+  "21-84": {
+    "codigo": "21-84",
+    "titulo": "Implementação de cultura anual de sequeiro - exclusiva para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 11
+  },
+  "21-85": {
+    "codigo": "21-85",
+    "titulo": "Instalação de empreendimento de comércio de combustíveis - exclusiva para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-86": {
+    "codigo": "21-86",
+    "titulo": "Instalação de ponto de abastecimento - exclusiva para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-87": {
+    "codigo": "21-87",
+    "titulo": "Instalação de recife artificial - exclusiva para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-88": {
+    "codigo": "21-88",
+    "titulo": "Operação de antena e de sistema de telecomunicações - exclusiva para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-89": {
+    "codigo": "21-89",
+    "titulo": "Operação de base aeroespacial - exclusiva para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-90": {
+    "codigo": "21-90",
+    "titulo": "Operação de ferrovias - exclusiva para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-91": {
+    "codigo": "21-91",
+    "titulo": "Operação de transposição de bacia - exclusiva para licenciamento federal",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "21-92": {
+    "codigo": "21-92",
+    "titulo": "Silvicultura de espécie nativa - Lei nº 12.651/2012: art. 35, §§ 1º, 3º",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 11
+  },
+  "21-93": {
+    "codigo": "21-93",
+    "titulo": "Silvicultura de espécie exótica - Lei nº 12.651/2012: art. 35, § 1º",
+    "pj": "Sim",
+    "pf": "Sim",
+    "pagina_pdf": 11
+  },
+  "22-1": {
+    "codigo": "22-1",
+    "titulo": "Rodovias, ferrovias, hidrovias, metropolitanos - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "22-2": {
+    "codigo": "22-2",
+    "titulo": "Construção de barragens e diques - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "22-3": {
+    "codigo": "22-3",
+    "titulo": "Construção de canais para drenagem - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "22-4": {
+    "codigo": "22-4",
+    "titulo": "Retificação do curso de água - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "22-5": {
+    "codigo": "22-5",
+    "titulo": "Abertura de barras, embocaduras e canais - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "22-6": {
+    "codigo": "22-6",
+    "titulo": "Transposição de bacias hidrográficas - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "22-7": {
+    "codigo": "22-7",
+    "titulo": "Construção de obras de arte - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  },
+  "22-8": {
+    "codigo": "22-8",
+    "titulo": "Outras obras de infraestrutura - Lei nº 6.938/1981: art. 10",
+    "pj": "Sim",
+    "pf": "Não",
+    "pagina_pdf": 11
+  }
+}
