@@ -169,9 +169,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .8
 .related-ftes a:active { background: #22583e; color: white; transform: translateY(1px); }
 
 /* Catálogo ambiental */
-:is(.catalogo-ibama, body:has(.cnae-consulta)) { --ink:#2e2030; --green:#713d52; --paper:#faf6ef; --border:#dcd1c6; --mint:#ffbb91; }
-:is(.catalogo-ibama, body:has(.cnae-consulta)) .top { background:#302132; border-bottom:1px solid #685364 }
-:is(.catalogo-ibama, body:has(.cnae-consulta)) .logo { color:#302132 }
+:is(.catalogo-ibama, body:has(.cnae-consulta, .cnae-multi)) { --ink:#2e2030; --green:#713d52; --paper:#faf6ef; --border:#dcd1c6; --mint:#ffbb91; }
+:is(.catalogo-ibama, body:has(.cnae-consulta, .cnae-multi)) .top { background:#302132; border-bottom:1px solid #685364 }
+:is(.catalogo-ibama, body:has(.cnae-consulta, .cnae-multi)) .logo { color:#302132 }
 .top [aria-current=page] { color:#ffcaab; text-decoration:underline; text-underline-offset:.4rem }
 .catalogo-ibama .fte { padding:0 0 2rem }
 .fte-capa { background:#35243a; color:white; position:relative; isolation:isolate; overflow:hidden }
@@ -179,13 +179,14 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .8
 .fte-capa .wrap { padding-block:2.7rem 4.6rem }
 .fte-capa h1 { color:#fff7ed; font:normal clamp(2.7rem,5.8vw,5rem)/.99 Georgia,serif; letter-spacing:-.052em; max-width:10.5em; margin:0 0 .85rem; text-wrap:balance }
 .fte-capa p { color:#fbe9da; max-width:28rem }
-:is(.catalogo-ibama .fte form, .cnae-consulta #search) { position:relative; margin:-2.25rem 0 2.25rem; max-width:none; padding:1.3rem; border:1px solid #d7c8bc; border-top:3px solid #bc6645; border-radius:.65rem; background:#fffcf7; box-shadow:0 8px 24px #42233312; grid-template-columns:minmax(12rem,1.7fr) minmax(10rem,1.1fr) minmax(8rem,.7fr) auto; align-items:end }
+.catalogo-ibama .fte form, .cnae-consulta #search, .multi-painel { position:relative; margin:-2.25rem 0 2.25rem; max-width:none; padding:1.3rem; border:1px solid #d7c8bc; border-top:3px solid #bc6645; border-radius:.65rem; background:#fffcf7; box-shadow:0 8px 24px #42233312; }
+:is(.catalogo-ibama .fte form, .cnae-consulta #search) { grid-template-columns:minmax(12rem,1.7fr) minmax(10rem,1.1fr) minmax(8rem,.7fr) auto; align-items:end }
 :is(.fte form, .cnae-consulta #search) label { font-size:.82rem; color:#563e48; min-width:0 }
 :is(.fte form :is(input,select,button), .cnae-consulta #search :is(input,select,button[type=submit])) { height:2.9rem; border:1px solid #b6a7a2; border-radius:.35rem; background:white; color:#352b32; font-size:.94rem }
 :is(.fte form button, .cnae-consulta #search button[type=submit]) { background:#71384f; color:white; border-color:#71384f; font-weight:bold; padding-inline:1.6rem }
 :is(.fte form button, .cnae-consulta #search button[type=submit]):hover { background:#54243b }
 .fte-contagem { display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; flex-wrap:wrap; margin-bottom:1rem }
-:is(.fte-contagem, .cnae-consulta .results-heading, .cnae-consulta .api-intro) h2 { font:normal 2rem/1.1 Georgia,serif; color:#482c3a }
+:is(.fte-contagem, .cnae-consulta .results-heading, .cnae-consulta .api-intro, .cnae-multi) h2 { font:normal 2rem/1.1 Georgia,serif; color:#482c3a }
 .fte-contagem p,.fte footer { color:#68565d; font-size:.85rem }
 .fte-grupo { display:grid; grid-template-columns:minmax(11rem,22%) minmax(0,1fr); gap:1rem; padding-block:1rem; border-top:1px solid #beaea4 }
 .fte-grupo h3 { font:normal 1.28rem/1.2 Georgia,serif; color:#4e3041; padding:.4rem 0 }
@@ -210,27 +211,25 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .8
  .fte-contagem { display:grid }
  .catalogo-ibama .fte form { margin-bottom:1.5rem; padding:1rem }
 }
-.modos {display:flex; flex-wrap:wrap;gap:.3rem;margin:1.3rem 0}
-.modos a {padding:.45rem .85rem;border:1px solid #92aea4;border-radius:2rem;color:white;text-decoration:none;font-weight:650;font-size:.9rem}
-.modos a[aria-current],.modos a:hover {background:#e5f3d3;color:#173c30}
-.multi-form {display:grid;grid-template-columns:minmax(9rem,1fr) minmax(12rem,2fr);gap:.55rem 1rem;max-width:54rem}
+.multi-form {display:grid;grid-template-columns:minmax(9rem,1fr) minmax(12rem,2fr);gap:.55rem 1rem}
 .multi-form label {display:grid;align-content:start;gap:.3rem;font-weight:650}
-.multi-form :is(input,textarea) {width:100%;padding:.7rem;border:1px solid #90a99c;border-radius:.45rem;font:inherit;color:#18352c}
-.multi-form small {grid-column:1/-1;color:#deebe2}
-.multi-form button {justify-self:start;background:var(--mint);color:var(--ink);border:0;border-radius:.4rem;padding:.65rem 1.2rem;font-weight:700}
+.multi-form :is(input,textarea) {width:100%;padding:.7rem;border:1px solid #b6a7a2;border-radius:.45rem;font:inherit;color:#352b32}
+.multi-form small {grid-column:1/-1;color:#68565d}
+.multi-painel button {justify-self:start;background:#71384f;color:white;border:0;border-radius:.4rem;padding:.65rem 1.2rem;font-weight:700}
+.multi-painel button:hover:not(:disabled) {background:#54243b}
+.multi-painel button:disabled {opacity:.65;cursor:wait}
 .multi-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;margin:1.25rem 0}
 .multi-card,.multi-analysis {border:1px solid var(--border);border-radius:.7rem;background:white;padding:1.2rem;overflow-wrap:anywhere}
 .multi-card small {color:var(--green);font-weight:700}
 .multi-card h3 span {display:block;margin:.4rem 0;font:600 1.2rem monospace}
 .multi-card p,.multi-card details,.multi-analysis p {margin-block:.7rem}
-.multi-analysis {background:#eff7e4;border-left:.4rem solid #437044}
+.multi-analysis {background:#f8eee3;border-left:.28rem solid #bc6645}
 .multi-analysis li {margin:.55rem 0}
 .multi-error {margin:1rem 0;padding:.8rem;background:#fff0da;color:#633714}
 @media(max-width:600px){.multi-form {grid-template-columns:1fr}}
-#importador {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem 1rem;max-width:54rem;margin:1rem 0 1.3rem}
+#importador {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem 1rem;align-items:end;margin:1rem 0 1.25rem;padding-bottom:1.25rem;border-bottom:1px solid var(--border)}
 #importador label {display:grid;gap:.3rem;font-weight:650}
-#importador :is(input,textarea,select) {min-width:0;width:100%;padding:.65rem;border-radius:.45rem;border:1px solid #90a99c;font:inherit;background:white;color:#18352c}
-#importador button {justify-self:start;padding:.6rem 1rem;font-weight:700;border-radius:.4rem;background:white;border:0}
+#importador :is(input,textarea,select) {min-width:0;width:100%;padding:.65rem;border-radius:.45rem;border:1px solid #b6a7a2;font:inherit;background:white;color:#352b32}
 #importador p {grid-column:1/-1}
 @media(max-width:600px){#importador{grid-template-columns:1fr}}
 #revisao-ocr {grid-column:1/-1;padding:1rem;border-radius:.5rem;background:#fff2d6;color:#402b13;border-left:4px solid #dd922d}
@@ -240,8 +239,8 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .8
 #revisao-ocr label {display:flex;align-items:center;gap:.5rem;margin-top:.65rem}
 #revisao-ocr input {width:auto}
 #revisao-ocr pre {white-space:pre-wrap;overflow-wrap:anywhere;max-height:12rem;overflow:auto}
-.colar-aviso,#colar-imagem {grid-column:1/-1;color:#e6efdf;font-size:.92rem}
-#colar-imagem {border:1px dashed #a8cbad;border-radius:.55rem;padding:.8rem}
+.colar-aviso,#colar-imagem {grid-column:1/-1;color:#68565d;font-size:.92rem}
+#colar-imagem {border:1px dashed #bc947e;border-radius:.55rem;padding:.8rem}
 #previa-recorte {display:block;max-width:100%;height:auto;max-height:19rem;object-fit:contain;margin-top:.6rem;background:white}
 .colar-aviso kbd {font:600 .9em monospace}
 
@@ -273,4 +272,16 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .8
   .cnae-consulta #search { grid-template-columns: minmax(0, 1fr); padding: 1rem; }
   .cnae-consulta #search .examples { grid-column: auto; }
   .cnae-multiplos { justify-self: start; }
+}
+
+.multi-cabecalho { display:flex; align-items:baseline; flex-wrap:wrap; justify-content:space-between; gap:.6rem 1rem; }
+.multi-cabecalho a { font-size:.9rem; font-weight:650; }
+.multi-painel h2 { font-size:1.55rem; }
+.multi-painel .multi-form { margin-top:.85rem; }
+.multi-painel { margin-bottom:0; }
+.cnae-multi { padding-bottom:2rem; }
+#aviso-importacao:empty { display:none; }
+@media(min-width:791px) {
+  #importador { grid-template-columns:minmax(12rem,1fr) minmax(0,2fr) auto; }
+  #importador:has(#colar-imagem:not([hidden])) button { grid-column:1/-1; }
 }

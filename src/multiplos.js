@@ -78,21 +78,64 @@ function multiPage(params) {
       '<div class="multi-grid">'+items.map(item=>multiCard(item,item.codigo===principal)).join('')+'</div>'+
       (errors.length?'':multiAnalysis(items))+'</section>';
   }
-  const header = html.slice(0,html.indexOf('<main')).replace('/app.js','/cartao.js')
-    .replace('<title>Consulta CNAE','<title>Múltiplos CNAEs · Consulta CNAE').replace(' aria-current="page"', '').replace('href="#api"','href="/#api"');
-  return asset(header+'<main><section class="hero"><div class="wrap hero-inner"><h1>Múltiplos CNAEs</h1>'+
-    '<p>Consulte o principal e os secundários para analisar as atividades em conjunto.</p>'+
-    '<nav class="modos" aria-label="Modo de consulta"><a href="/">Consulta individual</a><a href="/multiplos" aria-current="page">Múltiplos CNAEs</a></nav>'+
-    `<form id="importador"><label>Obter CNAEs por<select id="origem"><option value="cnpj">Número do CNPJ</option><option value="texto">Texto completo do cartão</option><option value="pdf">PDF do cartão</option><option value="imagem">Print dos CNAEs (Ctrl+V)</option></select></label>
-      <div class="colar-aviso">Copiou um print? Cole aqui com <kbd>Ctrl+V</kbd> (no Mac, <kbd>⌘V</kbd>). Inclua os títulos das atividades principal e secundárias.</div>
-      <div data-origem="imagem" id="colar-imagem" tabindex="0" hidden>Área para colar o recorte do cartão CNPJ<canvas id="previa-recorte" aria-label="Recorte do cartão colado" hidden></canvas></div>
-      <label data-origem="cnpj">Número do CNPJ<input name="numero" required placeholder="00.000.000/0001-00"></label>
-      <label data-origem="texto" hidden>Texto completo do cartão<textarea name="texto" required rows="4"></textarea></label>
-      <label data-origem="pdf" hidden>PDF do cartão (digitalizado ou com texto)<input type="file" name="arquivo" required accept="application/pdf,.pdf"></label>
-      <button type="submit">Identificar CNAEs</button><p id="aviso-importacao" role="status"></p></form><h2>Conferir CNAEs</h2>`+
-    '<form class="multi-form" action="/multiplos"><section id="revisao-ocr" hidden aria-label="Conferência do OCR"></section><label>CNAE principal<input required name="principal" value="'+escapeHtml(primary)+'" placeholder="3702-9/00"></label>'+
-    '<label>CNAEs secundários<textarea name="secundarios" rows="2" aria-describedby="separadores" placeholder="3701-1/00, 8122-2/00">'+escapeHtml(secondary)+'</textarea></label>'+
-    '<small id="separadores">Separe os códigos por vírgula, espaço ou quebra de linha.</small><button>Consultar conjunto</button></form></div></section>'+output+'</main></body></html>','text/html');
+  const header = html.slice(0, html.indexOf('<main'))
+    .replace('/app.js', '/cartao.js')
+    .replace('<title>Consulta CNAE', '<title>Múltiplos CNAEs · Consulta CNAE')
+    .replace('href="#api"', 'href="/#api"');
+  return asset(header+`<main class="cnae-multi">
+    <header class="fte-capa">
+      <div class="wrap">
+        <h1>Múltiplos CNAEs</h1>
+        <p>Consulte as atividades principal e secundárias de uma empresa e analise os CNAEs em conjunto.</p>
+      </div>
+    </header>
+    <div class="wrap">
+      <div class="multi-painel">
+        <div class="multi-cabecalho">
+          <h2 id="titulo-importacao">Obter CNAEs do cartão CNPJ</h2>
+          <a href="/">Consulta individual</a>
+        </div>
+        <form id="importador" aria-labelledby="titulo-importacao">
+          <label>Método de consulta
+            <select id="origem">
+              <option value="cnpj">Número do CNPJ</option>
+              <option value="texto">Texto completo do cartão</option>
+              <option value="pdf">PDF do cartão</option>
+              <option value="imagem">Print dos CNAEs (Ctrl+V)</option>
+            </select>
+          </label>
+          <label data-origem="cnpj">Número do CNPJ
+            <input name="numero" required placeholder="00.000.000/0001-00">
+          </label>
+          <label data-origem="texto" hidden>Texto completo do cartão
+            <textarea name="texto" required rows="4"></textarea>
+          </label>
+          <label data-origem="pdf" hidden>PDF do cartão (digitalizado ou com texto)
+            <input type="file" name="arquivo" required accept="application/pdf,.pdf">
+          </label>
+          <div data-origem="imagem" id="colar-imagem" tabindex="0" hidden>
+            Área para colar o recorte do cartão CNPJ
+            <canvas id="previa-recorte" aria-label="Recorte do cartão colado" hidden></canvas>
+          </div>
+          <button type="submit">Identificar CNAEs</button>
+          <p class="colar-aviso">Para importar um print, cole com <kbd>Ctrl+V</kbd> ou <kbd>⌘V</kbd>. Inclua os títulos das atividades principal e secundárias.</p>
+          <p id="aviso-importacao" role="status"></p>
+        </form>
+        <h2 id="titulo-revisao">Informar ou conferir CNAEs</h2>
+        <form class="multi-form" action="/multiplos" aria-labelledby="titulo-revisao">
+          <section id="revisao-ocr" hidden aria-label="Conferência do OCR"></section>
+          <label>CNAE principal
+            <input required name="principal" value="${escapeHtml(primary)}" placeholder="3702-9/00">
+          </label>
+          <label>CNAEs secundários
+            <textarea name="secundarios" rows="2" aria-describedby="separadores" placeholder="3701-1/00, 8122-2/00">${escapeHtml(secondary)}</textarea>
+          </label>
+          <small id="separadores">Separe os códigos por vírgula, espaço ou quebra de linha.</small>
+          <button>Consultar conjunto</button>
+        </form>
+      </div>
+    </div>
+    ${output}</main></body></html>`, 'text/html');
 }
 
 function fteReview(items) {
