@@ -12,30 +12,32 @@
   <header class="top">
     <div class="wrap nav">
       <a href="/" class="brand"><span class="logo" aria-hidden="true">▦</span> Consulta CNAE</a>
-      <nav aria-label="Navegação principal"><a href="/">Consultar CNAE</a><a href="/ftes">Consulta CTF</a><a href="#api">API e fontes</a></nav>
+      <nav aria-label="Navegação principal"><a href="/" aria-current="page">Consultar CNAE</a><a href="/ftes">Consulta CTF</a><a href="#api">API e fontes</a></nav>
     </div>
   </header>
-  <main id="consulta">
-    <section class="hero" aria-labelledby="title">
-      <div class="wrap hero-inner">
-        <div class="eyebrow"><span aria-hidden="true"></span>CNAE-SUBCLASSES 2.3</div>
-        <h1 id="title">Quais atividades este<br class="desktop"> CNAE abrange?</h1>
-        <p>Consulte os descritores, as atividades incluídas e as exclusões de cada subclasse com os dados da CONCLA/IBGE.</p>
-        <nav class="modos" aria-label="Modo de consulta"><a href="/" aria-current="page">Consulta individual</a><a href="/multiplos">Múltiplos CNAEs</a></nav>
-        <form id="search">
-          <label for="query" class="sr-only">Código CNAE ou atividade</label>
-          <div class="input-row">
-            <div class="input-shell"><span class="lens" aria-hidden="true"></span><input id="query" name="q" maxlength="100" placeholder="Digite um CNAE ou uma atividade" autocomplete="off"></div>
-            <button type="submit">Buscar</button>
-          </div>
-          <div class="examples"><span>Exemplos</span><button type="button" data-code="8122200">8122-2/00</button><button type="button" data-code="3702900">3702-9/00</button><button type="button" data-code="fossas sépticas">Fossas sépticas</button></div>
-        </form>
+  <main id="consulta" class="cnae-consulta">
+    <header class="fte-capa">
+      <div class="wrap">
+        <h1>Consultar CNAE</h1>
+        <p>Pesquise códigos, descritores e notas explicativas da CNAE 2.3, com dados da CONCLA/IBGE.</p>
       </div>
-    </section>
+    </header>
+    <div class="wrap">
+      <form id="search">
+        <label for="query">Código CNAE ou atividade
+          <input id="query" name="q" maxlength="100" placeholder="Ex.: 3702-9/00 ou fossas sépticas" autocomplete="off">
+        </label>
+        <label for="section">Seção
+          <select id="section"><option value="">Todas as seções</option></select>
+        </label>
+        <button type="submit">Buscar</button>
+        <div class="examples"><span>Exemplos</span><button type="button" data-code="8122200">8122-2/00</button><button type="button" data-code="3702900">3702-9/00</button><button type="button" data-code="fossas sépticas">Fossas sépticas</button></div>
+        <a class="cnae-multiplos" href="/multiplos">Múltiplos CNAEs</a>
+      </form>
+    </div>
     <div class="wrap workspace">
       <div class="results-heading">
         <div><h2 id="results-title">Resultado da consulta</h2><p id="status" role="status"></p></div>
-        <label class="filter" for="section"><span>Seção</span><select id="section"><option value="">Todas as seções</option></select></label>
       </div>
       <div id="results" aria-labelledby="results-title"></div>
       <nav id="pages" class="pages" aria-label="Paginação" hidden><button type="button" id="prev">Anterior</button><span id="page-label"></span><button type="button" id="next">Próxima</button></nav>

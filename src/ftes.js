@@ -78,7 +78,7 @@ function relacionadas(code) {
   });
 }
 function paginaFte(titulo,body) {
-  return asset(html.slice(0,html.indexOf('<main')).replace('<script src="/app.js" defer></script>','').replace('<title>Consulta CNAE','<title>'+escapeHtml(titulo)+' · Consulta CNAE').replace('href="#api"','href="/#api"').replace('<body>', '<body class="catalogo-ibama">').replace('href="/ftes"', 'aria-current="page" href="/ftes"')+
+  return asset(html.slice(0,html.indexOf('<main')).replace('<script src="/app.js" defer></script>','').replace('<title>Consulta CNAE','<title>'+escapeHtml(titulo)+' · Consulta CNAE').replace('href="#api"','href="/#api"').replace('<body>', '<body class="catalogo-ibama">').replace(' aria-current="page"', '').replace('href="/ftes"', 'aria-current="page" href="/ftes"')+
     '<main class="fte"><header class="fte-capa"><div class="wrap"><h1>'+escapeHtml(titulo)+'</h1><p>Pesquise nas Fichas Técnicas de Enquadramento do Ibama.</p></div></header>'+body+'</main></body></html>','text/html');
 }
 function selecao(name,label,options,value) {

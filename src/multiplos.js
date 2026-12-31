@@ -79,7 +79,7 @@ function multiPage(params) {
       (errors.length?'':multiAnalysis(items))+'</section>';
   }
   const header = html.slice(0,html.indexOf('<main')).replace('/app.js','/cartao.js')
-    .replace('<title>Consulta CNAE','<title>Múltiplos CNAEs · Consulta CNAE').replace('href="#api"','href="/#api"');
+    .replace('<title>Consulta CNAE','<title>Múltiplos CNAEs · Consulta CNAE').replace(' aria-current="page"', '').replace('href="#api"','href="/#api"');
   return asset(header+'<main><section class="hero"><div class="wrap hero-inner"><h1>Múltiplos CNAEs</h1>'+
     '<p>Consulte o principal e os secundários para analisar as atividades em conjunto.</p>'+
     '<nav class="modos" aria-label="Modo de consulta"><a href="/">Consulta individual</a><a href="/multiplos" aria-current="page">Múltiplos CNAEs</a></nav>'+
